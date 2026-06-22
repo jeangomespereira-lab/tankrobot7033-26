@@ -795,3 +795,7 @@ Se o joystick esquerdo for empurrado para frente em um joystick com valor -1:
 - Usa PID e feedforward para controlar velocidade e ângulo do módulo.
 - Otimiza o ângulo para minimizar a rotação do módulo e suavizar o movimento.
 - Aplica voltagem aos motores para executar a velocidade desejada.
+
+## Créditos
+- Código base: WPILib Examples (FIRST Robotics), "swervebot"
+- Adaptação: Equipe Manna Roosters 7033
